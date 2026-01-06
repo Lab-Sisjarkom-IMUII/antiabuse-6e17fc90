@@ -1,0 +1,11 @@
+{
+  "name": "Antiabuse",
+  "framework": "laravel",
+  "language": "php",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npm start",
+  "domain": "antiabuse",
+  "email": "rifqinasution1@gmail.com",
+  "secretKey": "imuii_79ad75242ecb7b8fcbbaa6f216c9258e8882d432a0fd34bcbeac208f8b8a2c06",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/antiabuse-6e17fc90.git"
+}
